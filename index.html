@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Javascript String and Math Methods</title>
+</head>
+<body>
+    <h1>Javascript String and Math Methods</h1>
+    <h2>String Methods</h2>
+    <script>
+        var str = "Coding is fun";
+        document.write("This string is is <b>" + str + "</b> <br>");
+        document.write(str.toUpperCase() + "<br>");
+        document.write(str.toLowerCase() + "<br>");
+        document.write(str.startsWith("Coding") + "<br>");
+
+        var teststr = 'I am learning Javascript';
+        var patt = /Javascript/;
+        var res = patt.test(teststr);
+        document.write(res + "<br>");
+
+        document.write(Math.random());
+        document.write("<br>");
+        document.write(Math.floor(4.78));
+    </script>
+</body>
+</html>
